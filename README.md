@@ -27,9 +27,7 @@ The objective is to present the data in a clear and interactive format, making i
 | Power Query | Data cleaning and transformation |
 | DAX | Calculations and analytical measures |
 
-## Dataset Description
 
-**Dataset:** `Smoking_Health_Analysis.xlsx`
 
 The dataset contains 10,000 patient records with information covering demographic characteristics, smoking behavior, and health indicators.
 
